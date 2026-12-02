@@ -1,4 +1,7 @@
 #!/usr/bin/env bash
+
+#ADDING COMMENT HEADER FOR CMSC 362 Exam - Megan Seaman edited on 12/2/26
+
 # pipes.sh: Animated pipes terminal screensaver.
 # https://github.com/pipeseroni/pipes.sh
 #
